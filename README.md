@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/e7307ae2-7e35-403a-9cce-7919c5fa2113?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # 🛠️ Embedded Complementary Projects
 
 [![PlatformIO](https://img.shields.io/badge/PlatformIO-Orange?style=flat-square&logo=platformio&logoColor=white)](https://platformio.org/)
